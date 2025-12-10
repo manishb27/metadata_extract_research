@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+env/
+venv/
+
+# Environment Variables
+.env
+
+# Logs and Data
+logs/
+*.log
+test_data_tmp/
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS Artifacts
+.DS_Store
